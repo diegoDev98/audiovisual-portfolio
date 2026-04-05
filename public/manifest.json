@@ -1,0 +1,22 @@
+{
+  "name": "Juli - Guionista & Técnica en Producción Audiovisual",
+  "short_name": "Juli Portfolio",
+  "description": "Portfolio profesional de Julieta Solange Fernandez - Técnica en Producción Audiovisual especializada en guiones creativos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf5ff",
+  "theme_color": "#ed5fff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["entertainment", "productivity", "business"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
